@@ -1,0 +1,2645 @@
+{
+  "saved_at": "2026-05-07T22:02:14.265105",
+  "name": "manual_run",
+  "config": {
+    "sim_minutes_per_real_second": 20.0,
+    "inbound_interval_min": 3.0,
+    "inbound_interval_max": 8.0,
+    "pick_interval_min": 2.0,
+    "pick_interval_max": 6.0,
+    "receive_time_min": 1.0,
+    "receive_time_max": 3.0,
+    "pick_time_min": 0.8,
+    "pick_time_max": 2.0,
+    "putaway_time_min": 0.6,
+    "putaway_time_max": 1.5,
+    "workers_receiving": 2,
+    "workers_picking": 3,
+    "storage_capacity": 150,
+    "initial_inventory": 60,
+    "seed": 42,
+    "horizon_minutes": 480.0,
+    "sample_interval_minutes": 1.0
+  },
+  "kpis": {
+    "sim_time": 200.0,
+    "inventory": 102.0,
+    "received": 402.0,
+    "picked": 360.0,
+    "backorders": 0.0,
+    "lost_inbound": 0.0,
+    "fill_rate": 1.0,
+    "avg_pick_lt": 1.3830960625132636,
+    "avg_inbound_lt": 3.1295167881611587
+  },
+  "timeseries": [
+    {
+      "time": 0,
+      "inventory": 60.0,
+      "received_total": 0.0,
+      "picked_total": 0.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 1.0,
+      "inventory": 60.0,
+      "received_total": 0.0,
+      "picked_total": 0.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 2.0,
+      "inventory": 60.0,
+      "received_total": 0.0,
+      "picked_total": 0.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 3.0,
+      "inventory": 60.0,
+      "received_total": 0.0,
+      "picked_total": 0.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 4.0,
+      "inventory": 54.0,
+      "received_total": 0.0,
+      "picked_total": 6.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 5.0,
+      "inventory": 54.0,
+      "received_total": 0.0,
+      "picked_total": 6.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 6.0,
+      "inventory": 54.0,
+      "received_total": 0.0,
+      "picked_total": 6.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 7.0,
+      "inventory": 51.0,
+      "received_total": 0.0,
+      "picked_total": 9.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 8.0,
+      "inventory": 58.0,
+      "received_total": 7.0,
+      "picked_total": 9.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 9.0,
+      "inventory": 58.0,
+      "received_total": 7.0,
+      "picked_total": 9.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 10.0,
+      "inventory": 58.0,
+      "received_total": 7.0,
+      "picked_total": 9.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 11.0,
+      "inventory": 53.0,
+      "received_total": 7.0,
+      "picked_total": 14.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 12.0,
+      "inventory": 53.0,
+      "received_total": 7.0,
+      "picked_total": 14.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 13.0,
+      "inventory": 53.0,
+      "received_total": 7.0,
+      "picked_total": 14.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 14.0,
+      "inventory": 53.0,
+      "received_total": 7.0,
+      "picked_total": 14.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 15.0,
+      "inventory": 53.0,
+      "received_total": 7.0,
+      "picked_total": 14.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 16.0,
+      "inventory": 56.0,
+      "received_total": 18.0,
+      "picked_total": 22.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 17.0,
+      "inventory": 56.0,
+      "received_total": 18.0,
+      "picked_total": 22.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 18.0,
+      "inventory": 54.0,
+      "received_total": 18.0,
+      "picked_total": 24.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 19.0,
+      "inventory": 54.0,
+      "received_total": 18.0,
+      "picked_total": 24.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 20.0,
+      "inventory": 54.0,
+      "received_total": 18.0,
+      "picked_total": 24.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 21.0,
+      "inventory": 54.0,
+      "received_total": 18.0,
+      "picked_total": 24.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 22.0,
+      "inventory": 72.0,
+      "received_total": 36.0,
+      "picked_total": 24.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 23.0,
+      "inventory": 65.0,
+      "received_total": 36.0,
+      "picked_total": 31.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 24.0,
+      "inventory": 65.0,
+      "received_total": 36.0,
+      "picked_total": 31.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 25.0,
+      "inventory": 65.0,
+      "received_total": 36.0,
+      "picked_total": 31.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 26.0,
+      "inventory": 63.0,
+      "received_total": 36.0,
+      "picked_total": 33.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 27.0,
+      "inventory": 63.0,
+      "received_total": 36.0,
+      "picked_total": 33.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 28.0,
+      "inventory": 79.0,
+      "received_total": 52.0,
+      "picked_total": 33.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 29.0,
+      "inventory": 79.0,
+      "received_total": 52.0,
+      "picked_total": 33.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 30.0,
+      "inventory": 79.0,
+      "received_total": 52.0,
+      "picked_total": 33.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 31.0,
+      "inventory": 71.0,
+      "received_total": 52.0,
+      "picked_total": 41.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 32.0,
+      "inventory": 71.0,
+      "received_total": 52.0,
+      "picked_total": 41.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 33.0,
+      "inventory": 71.0,
+      "received_total": 52.0,
+      "picked_total": 41.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 34.0,
+      "inventory": 69.0,
+      "received_total": 52.0,
+      "picked_total": 43.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 35.0,
+      "inventory": 85.0,
+      "received_total": 68.0,
+      "picked_total": 43.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 36.0,
+      "inventory": 85.0,
+      "received_total": 68.0,
+      "picked_total": 43.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 37.0,
+      "inventory": 85.0,
+      "received_total": 68.0,
+      "picked_total": 43.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 38.0,
+      "inventory": 80.0,
+      "received_total": 68.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 39.0,
+      "inventory": 80.0,
+      "received_total": 68.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 40.0,
+      "inventory": 99.0,
+      "received_total": 87.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 41.0,
+      "inventory": 99.0,
+      "received_total": 87.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 42.0,
+      "inventory": 99.0,
+      "received_total": 87.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 43.0,
+      "inventory": 99.0,
+      "received_total": 87.0,
+      "picked_total": 48.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 44.0,
+      "inventory": 94.0,
+      "received_total": 87.0,
+      "picked_total": 53.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 45.0,
+      "inventory": 94.0,
+      "received_total": 87.0,
+      "picked_total": 53.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 46.0,
+      "inventory": 101.0,
+      "received_total": 94.0,
+      "picked_total": 53.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 47.0,
+      "inventory": 101.0,
+      "received_total": 94.0,
+      "picked_total": 53.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 48.0,
+      "inventory": 97.0,
+      "received_total": 94.0,
+      "picked_total": 57.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 49.0,
+      "inventory": 97.0,
+      "received_total": 94.0,
+      "picked_total": 57.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 50.0,
+      "inventory": 97.0,
+      "received_total": 94.0,
+      "picked_total": 57.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 51.0,
+      "inventory": 95.0,
+      "received_total": 94.0,
+      "picked_total": 59.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 52.0,
+      "inventory": 95.0,
+      "received_total": 94.0,
+      "picked_total": 59.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 53.0,
+      "inventory": 107.0,
+      "received_total": 106.0,
+      "picked_total": 59.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 54.0,
+      "inventory": 107.0,
+      "received_total": 106.0,
+      "picked_total": 59.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 55.0,
+      "inventory": 101.0,
+      "received_total": 106.0,
+      "picked_total": 65.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 56.0,
+      "inventory": 101.0,
+      "received_total": 106.0,
+      "picked_total": 65.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 57.0,
+      "inventory": 90.0,
+      "received_total": 106.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 58.0,
+      "inventory": 90.0,
+      "received_total": 106.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 59.0,
+      "inventory": 90.0,
+      "received_total": 106.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 60.0,
+      "inventory": 110.0,
+      "received_total": 126.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 61.0,
+      "inventory": 110.0,
+      "received_total": 126.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 62.0,
+      "inventory": 110.0,
+      "received_total": 126.0,
+      "picked_total": 76.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 63.0,
+      "inventory": 100.0,
+      "received_total": 126.0,
+      "picked_total": 86.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 64.0,
+      "inventory": 100.0,
+      "received_total": 126.0,
+      "picked_total": 86.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 1.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 65.0,
+      "inventory": 113.0,
+      "received_total": 139.0,
+      "picked_total": 86.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 66.0,
+      "inventory": 114.0,
+      "received_total": 148.0,
+      "picked_total": 94.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 67.0,
+      "inventory": 114.0,
+      "received_total": 148.0,
+      "picked_total": 94.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 68.0,
+      "inventory": 114.0,
+      "received_total": 148.0,
+      "picked_total": 94.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 69.0,
+      "inventory": 111.0,
+      "received_total": 148.0,
+      "picked_total": 97.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 70.0,
+      "inventory": 111.0,
+      "received_total": 148.0,
+      "picked_total": 97.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 71.0,
+      "inventory": 111.0,
+      "received_total": 148.0,
+      "picked_total": 97.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 72.0,
+      "inventory": 100.0,
+      "received_total": 148.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 73.0,
+      "inventory": 118.0,
+      "received_total": 166.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 74.0,
+      "inventory": 118.0,
+      "received_total": 166.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 75.0,
+      "inventory": 118.0,
+      "received_total": 166.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 76.0,
+      "inventory": 118.0,
+      "received_total": 166.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 77.0,
+      "inventory": 118.0,
+      "received_total": 166.0,
+      "picked_total": 108.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 78.0,
+      "inventory": 113.0,
+      "received_total": 171.0,
+      "picked_total": 118.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 79.0,
+      "inventory": 113.0,
+      "received_total": 171.0,
+      "picked_total": 118.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 80.0,
+      "inventory": 113.0,
+      "received_total": 171.0,
+      "picked_total": 118.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 81.0,
+      "inventory": 113.0,
+      "received_total": 171.0,
+      "picked_total": 118.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 82.0,
+      "inventory": 113.0,
+      "received_total": 171.0,
+      "picked_total": 118.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 83.0,
+      "inventory": 107.0,
+      "received_total": 171.0,
+      "picked_total": 124.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 84.0,
+      "inventory": 107.0,
+      "received_total": 171.0,
+      "picked_total": 124.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 85.0,
+      "inventory": 107.0,
+      "received_total": 171.0,
+      "picked_total": 124.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 86.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 87.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 88.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 89.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 90.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 91.0,
+      "inventory": 117.0,
+      "received_total": 184.0,
+      "picked_total": 127.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 92.0,
+      "inventory": 107.0,
+      "received_total": 184.0,
+      "picked_total": 137.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 93.0,
+      "inventory": 107.0,
+      "received_total": 184.0,
+      "picked_total": 137.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 94.0,
+      "inventory": 118.0,
+      "received_total": 195.0,
+      "picked_total": 137.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 95.0,
+      "inventory": 118.0,
+      "received_total": 195.0,
+      "picked_total": 137.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 96.0,
+      "inventory": 133.0,
+      "received_total": 210.0,
+      "picked_total": 137.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 97.0,
+      "inventory": 127.0,
+      "received_total": 210.0,
+      "picked_total": 143.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 98.0,
+      "inventory": 127.0,
+      "received_total": 210.0,
+      "picked_total": 143.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 99.0,
+      "inventory": 127.0,
+      "received_total": 210.0,
+      "picked_total": 143.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 100.0,
+      "inventory": 116.0,
+      "received_total": 210.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 101.0,
+      "inventory": 116.0,
+      "received_total": 210.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 102.0,
+      "inventory": 116.0,
+      "received_total": 210.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 103.0,
+      "inventory": 136.0,
+      "received_total": 230.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 104.0,
+      "inventory": 136.0,
+      "received_total": 230.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 105.0,
+      "inventory": 136.0,
+      "received_total": 230.0,
+      "picked_total": 154.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 106.0,
+      "inventory": 132.0,
+      "received_total": 230.0,
+      "picked_total": 158.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 107.0,
+      "inventory": 132.0,
+      "received_total": 230.0,
+      "picked_total": 158.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 108.0,
+      "inventory": 132.0,
+      "received_total": 230.0,
+      "picked_total": 158.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 109.0,
+      "inventory": 132.0,
+      "received_total": 230.0,
+      "picked_total": 158.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 110.0,
+      "inventory": 134.0,
+      "received_total": 240.0,
+      "picked_total": 166.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 111.0,
+      "inventory": 134.0,
+      "received_total": 240.0,
+      "picked_total": 166.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 112.0,
+      "inventory": 134.0,
+      "received_total": 240.0,
+      "picked_total": 166.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 113.0,
+      "inventory": 134.0,
+      "received_total": 240.0,
+      "picked_total": 166.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 114.0,
+      "inventory": 145.0,
+      "received_total": 251.0,
+      "picked_total": 166.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 115.0,
+      "inventory": 138.0,
+      "received_total": 251.0,
+      "picked_total": 173.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 116.0,
+      "inventory": 138.0,
+      "received_total": 251.0,
+      "picked_total": 173.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 117.0,
+      "inventory": 138.0,
+      "received_total": 251.0,
+      "picked_total": 173.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 118.0,
+      "inventory": 135.0,
+      "received_total": 251.0,
+      "picked_total": 176.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 119.0,
+      "inventory": 135.0,
+      "received_total": 251.0,
+      "picked_total": 176.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 120.0,
+      "inventory": 140.0,
+      "received_total": 256.0,
+      "picked_total": 176.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 121.0,
+      "inventory": 137.0,
+      "received_total": 256.0,
+      "picked_total": 179.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 122.0,
+      "inventory": 137.0,
+      "received_total": 256.0,
+      "picked_total": 179.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 123.0,
+      "inventory": 137.0,
+      "received_total": 256.0,
+      "picked_total": 179.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 124.0,
+      "inventory": 137.0,
+      "received_total": 256.0,
+      "picked_total": 179.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 125.0,
+      "inventory": 137.0,
+      "received_total": 256.0,
+      "picked_total": 179.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 126.0,
+      "inventory": 134.0,
+      "received_total": 256.0,
+      "picked_total": 182.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 127.0,
+      "inventory": 141.0,
+      "received_total": 263.0,
+      "picked_total": 182.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 128.0,
+      "inventory": 141.0,
+      "received_total": 263.0,
+      "picked_total": 182.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 129.0,
+      "inventory": 141.0,
+      "received_total": 263.0,
+      "picked_total": 182.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 130.0,
+      "inventory": 141.0,
+      "received_total": 263.0,
+      "picked_total": 182.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 131.0,
+      "inventory": 131.0,
+      "received_total": 263.0,
+      "picked_total": 192.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 132.0,
+      "inventory": 131.0,
+      "received_total": 263.0,
+      "picked_total": 192.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 133.0,
+      "inventory": 123.0,
+      "received_total": 263.0,
+      "picked_total": 200.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 134.0,
+      "inventory": 143.0,
+      "received_total": 283.0,
+      "picked_total": 200.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 135.0,
+      "inventory": 143.0,
+      "received_total": 283.0,
+      "picked_total": 200.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 136.0,
+      "inventory": 135.0,
+      "received_total": 283.0,
+      "picked_total": 208.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 137.0,
+      "inventory": 135.0,
+      "received_total": 283.0,
+      "picked_total": 208.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 138.0,
+      "inventory": 135.0,
+      "received_total": 283.0,
+      "picked_total": 208.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 139.0,
+      "inventory": 141.0,
+      "received_total": 289.0,
+      "picked_total": 208.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 140.0,
+      "inventory": 133.0,
+      "received_total": 289.0,
+      "picked_total": 216.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 141.0,
+      "inventory": 133.0,
+      "received_total": 289.0,
+      "picked_total": 216.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 142.0,
+      "inventory": 133.0,
+      "received_total": 289.0,
+      "picked_total": 216.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 143.0,
+      "inventory": 133.0,
+      "received_total": 289.0,
+      "picked_total": 216.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 144.0,
+      "inventory": 133.0,
+      "received_total": 297.0,
+      "picked_total": 224.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 145.0,
+      "inventory": 133.0,
+      "received_total": 297.0,
+      "picked_total": 224.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 146.0,
+      "inventory": 133.0,
+      "received_total": 297.0,
+      "picked_total": 224.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 147.0,
+      "inventory": 123.0,
+      "received_total": 297.0,
+      "picked_total": 234.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 148.0,
+      "inventory": 123.0,
+      "received_total": 297.0,
+      "picked_total": 234.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 149.0,
+      "inventory": 123.0,
+      "received_total": 297.0,
+      "picked_total": 234.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 150.0,
+      "inventory": 120.0,
+      "received_total": 304.0,
+      "picked_total": 244.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 151.0,
+      "inventory": 120.0,
+      "received_total": 304.0,
+      "picked_total": 244.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 152.0,
+      "inventory": 120.0,
+      "received_total": 304.0,
+      "picked_total": 244.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 153.0,
+      "inventory": 120.0,
+      "received_total": 304.0,
+      "picked_total": 244.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 154.0,
+      "inventory": 124.0,
+      "received_total": 316.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 155.0,
+      "inventory": 124.0,
+      "received_total": 316.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 156.0,
+      "inventory": 124.0,
+      "received_total": 316.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 157.0,
+      "inventory": 124.0,
+      "received_total": 316.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 158.0,
+      "inventory": 129.0,
+      "received_total": 321.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 159.0,
+      "inventory": 129.0,
+      "received_total": 321.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 160.0,
+      "inventory": 129.0,
+      "received_total": 321.0,
+      "picked_total": 252.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 161.0,
+      "inventory": 120.0,
+      "received_total": 321.0,
+      "picked_total": 261.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 162.0,
+      "inventory": 120.0,
+      "received_total": 321.0,
+      "picked_total": 261.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 163.0,
+      "inventory": 120.0,
+      "received_total": 321.0,
+      "picked_total": 261.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 164.0,
+      "inventory": 110.0,
+      "received_total": 321.0,
+      "picked_total": 271.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 165.0,
+      "inventory": 110.0,
+      "received_total": 321.0,
+      "picked_total": 271.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 166.0,
+      "inventory": 110.0,
+      "received_total": 321.0,
+      "picked_total": 271.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 167.0,
+      "inventory": 121.0,
+      "received_total": 332.0,
+      "picked_total": 271.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 168.0,
+      "inventory": 111.0,
+      "received_total": 332.0,
+      "picked_total": 281.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 169.0,
+      "inventory": 111.0,
+      "received_total": 332.0,
+      "picked_total": 281.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 170.0,
+      "inventory": 117.0,
+      "received_total": 338.0,
+      "picked_total": 281.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 171.0,
+      "inventory": 107.0,
+      "received_total": 338.0,
+      "picked_total": 291.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 172.0,
+      "inventory": 107.0,
+      "received_total": 338.0,
+      "picked_total": 291.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 173.0,
+      "inventory": 103.0,
+      "received_total": 338.0,
+      "picked_total": 295.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 174.0,
+      "inventory": 103.0,
+      "received_total": 338.0,
+      "picked_total": 295.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 175.0,
+      "inventory": 92.0,
+      "received_total": 338.0,
+      "picked_total": 306.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 176.0,
+      "inventory": 92.0,
+      "received_total": 338.0,
+      "picked_total": 306.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 177.0,
+      "inventory": 104.0,
+      "received_total": 350.0,
+      "picked_total": 306.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 178.0,
+      "inventory": 96.0,
+      "received_total": 350.0,
+      "picked_total": 314.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 179.0,
+      "inventory": 96.0,
+      "received_total": 350.0,
+      "picked_total": 314.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 180.0,
+      "inventory": 96.0,
+      "received_total": 350.0,
+      "picked_total": 314.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 181.0,
+      "inventory": 111.0,
+      "received_total": 365.0,
+      "picked_total": 314.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 182.0,
+      "inventory": 111.0,
+      "received_total": 365.0,
+      "picked_total": 314.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 183.0,
+      "inventory": 106.0,
+      "received_total": 365.0,
+      "picked_total": 319.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 184.0,
+      "inventory": 106.0,
+      "received_total": 365.0,
+      "picked_total": 319.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 185.0,
+      "inventory": 106.0,
+      "received_total": 365.0,
+      "picked_total": 319.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 186.0,
+      "inventory": 94.0,
+      "received_total": 365.0,
+      "picked_total": 331.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 187.0,
+      "inventory": 94.0,
+      "received_total": 365.0,
+      "picked_total": 331.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 188.0,
+      "inventory": 94.0,
+      "received_total": 365.0,
+      "picked_total": 331.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 189.0,
+      "inventory": 90.0,
+      "received_total": 372.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 190.0,
+      "inventory": 90.0,
+      "received_total": 372.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 191.0,
+      "inventory": 103.0,
+      "received_total": 385.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 192.0,
+      "inventory": 103.0,
+      "received_total": 385.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 193.0,
+      "inventory": 103.0,
+      "received_total": 385.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 194.0,
+      "inventory": 103.0,
+      "received_total": 385.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 195.0,
+      "inventory": 115.0,
+      "received_total": 397.0,
+      "picked_total": 342.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 196.0,
+      "inventory": 109.0,
+      "received_total": 397.0,
+      "picked_total": 348.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.0,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 197.0,
+      "inventory": 109.0,
+      "received_total": 397.0,
+      "picked_total": 348.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.0
+    },
+    {
+      "time": 198.0,
+      "inventory": 109.0,
+      "received_total": 397.0,
+      "picked_total": 348.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    },
+    {
+      "time": 199.0,
+      "inventory": 109.0,
+      "received_total": 397.0,
+      "picked_total": 348.0,
+      "backorders_total": 0.0,
+      "lost_inbound_total": 0.0,
+      "receiving_utilization": 0.5,
+      "picking_utilization": 0.3333333333333333
+    }
+  ],
+  "events": [
+    {
+      "time": 3.0674885351208405,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 6.950225917350387,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 7.945025067128419,
+      "event_type": "inbound",
+      "message": "Inbound accepted 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 10.618251549416854,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 15.314948358860757,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 15.880733912725134,
+      "event_type": "inbound",
+      "message": "Inbound accepted 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 17.68118320602472,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 2/2",
+      "quantity": 2
+    },
+    {
+      "time": 21.5021453837563,
+      "event_type": "inbound",
+      "message": "Inbound accepted 18/18",
+      "quantity": 18
+    },
+    {
+      "time": 22.980734255656326,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 25.577136310716554,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 2/2",
+      "quantity": 2
+    },
+    {
+      "time": 27.11420345205181,
+      "event_type": "inbound",
+      "message": "Inbound accepted 16/16",
+      "quantity": 16
+    },
+    {
+      "time": 30.2044036854347,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 33.095472549006445,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 2/2",
+      "quantity": 2
+    },
+    {
+      "time": 34.56426207449842,
+      "event_type": "inbound",
+      "message": "Inbound accepted 16/16",
+      "quantity": 16
+    },
+    {
+      "time": 37.26899528437786,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 39.21800698810307,
+      "event_type": "inbound",
+      "message": "Inbound accepted 19/19",
+      "quantity": 19
+    },
+    {
+      "time": 43.1209628575022,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 45.33209339563122,
+      "event_type": "inbound",
+      "message": "Inbound accepted 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 47.28341657100384,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 4/4",
+      "quantity": 4
+    },
+    {
+      "time": 50.84704031895202,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 2/2",
+      "quantity": 2
+    },
+    {
+      "time": 52.34886859304744,
+      "event_type": "inbound",
+      "message": "Inbound accepted 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 54.82047566314624,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 56.367080191927954,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 59.04439011117377,
+      "event_type": "inbound",
+      "message": "Inbound accepted 20/20",
+      "quantity": 20
+    },
+    {
+      "time": 62.1964404291287,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 64.07850632909278,
+      "event_type": "inbound",
+      "message": "Inbound accepted 13/13",
+      "quantity": 13
+    },
+    {
+      "time": 65.70286292952471,
+      "event_type": "inbound",
+      "message": "Inbound accepted 9/9",
+      "quantity": 9
+    },
+    {
+      "time": 65.74269460853918,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 68.18586785187357,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 71.24019194131864,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 72.66977599887845,
+      "event_type": "inbound",
+      "message": "Inbound accepted 18/18",
+      "quantity": 18
+    },
+    {
+      "time": 77.512058727349,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 77.54357740103237,
+      "event_type": "inbound",
+      "message": "Inbound accepted 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 82.13771989412156,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 85.39057094586767,
+      "event_type": "inbound",
+      "message": "Inbound accepted 13/13",
+      "quantity": 13
+    },
+    {
+      "time": 85.69044619894129,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 91.92130762529192,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 93.62083928007664,
+      "event_type": "inbound",
+      "message": "Inbound accepted 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 95.58378801882303,
+      "event_type": "inbound",
+      "message": "Inbound accepted 15/15",
+      "quantity": 15
+    },
+    {
+      "time": 96.91743163010068,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 99.68897910299769,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 102.91180295779436,
+      "event_type": "inbound",
+      "message": "Inbound accepted 20/20",
+      "quantity": 20
+    },
+    {
+      "time": 105.9443315954267,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 4/4",
+      "quantity": 4
+    },
+    {
+      "time": 109.0022547913099,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 109.98111944410631,
+      "event_type": "inbound",
+      "message": "Inbound accepted 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 113.28430069333318,
+      "event_type": "inbound",
+      "message": "Inbound accepted 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 114.36610123297982,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 117.57424163498672,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 119.10496780495903,
+      "event_type": "inbound",
+      "message": "Inbound accepted 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 120.55968153431073,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 125.65456951701042,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 3/3",
+      "quantity": 3
+    },
+    {
+      "time": 126.54423013578857,
+      "event_type": "inbound",
+      "message": "Inbound accepted 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 130.4996383681841,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 132.02258565146198,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 133.2490783011312,
+      "event_type": "inbound",
+      "message": "Inbound accepted 20/20",
+      "quantity": 20
+    },
+    {
+      "time": 135.70451242987843,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 138.18707906982357,
+      "event_type": "inbound",
+      "message": "Inbound accepted 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 139.2730284490679,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 143.28116530945283,
+      "event_type": "inbound",
+      "message": "Inbound accepted 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 143.78032547187976,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 146.7416978057458,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 149.2967054633538,
+      "event_type": "inbound",
+      "message": "Inbound accepted 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 149.51355435449565,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 153.1195855145708,
+      "event_type": "inbound",
+      "message": "Inbound accepted 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 153.8924337317556,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 157.0235559055077,
+      "event_type": "inbound",
+      "message": "Inbound accepted 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 160.14055045243617,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 9/9",
+      "quantity": 9
+    },
+    {
+      "time": 163.02964325788884,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 166.17271145798128,
+      "event_type": "inbound",
+      "message": "Inbound accepted 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 167.4694485834303,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 169.2753706783367,
+      "event_type": "inbound",
+      "message": "Inbound accepted 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 170.48988778154202,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 10/10",
+      "quantity": 10
+    },
+    {
+      "time": 172.04823704542156,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 4/4",
+      "quantity": 4
+    },
+    {
+      "time": 174.95419232442595,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 176.55909317983307,
+      "event_type": "inbound",
+      "message": "Inbound accepted 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 177.90390303995324,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 8/8",
+      "quantity": 8
+    },
+    {
+      "time": 180.19042634222492,
+      "event_type": "inbound",
+      "message": "Inbound accepted 15/15",
+      "quantity": 15
+    },
+    {
+      "time": 182.01217732778338,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 5/5",
+      "quantity": 5
+    },
+    {
+      "time": 185.2969940748821,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 188.20548262387047,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 11/11",
+      "quantity": 11
+    },
+    {
+      "time": 188.24502400337607,
+      "event_type": "inbound",
+      "message": "Inbound accepted 7/7",
+      "quantity": 7
+    },
+    {
+      "time": 190.61737374835383,
+      "event_type": "inbound",
+      "message": "Inbound accepted 13/13",
+      "quantity": 13
+    },
+    {
+      "time": 194.5855908714934,
+      "event_type": "inbound",
+      "message": "Inbound accepted 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 195.2866352263291,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 6/6",
+      "quantity": 6
+    },
+    {
+      "time": 199.60241897084342,
+      "event_type": "outbound",
+      "message": "Outbound fulfilled 12/12",
+      "quantity": 12
+    },
+    {
+      "time": 199.7145860856153,
+      "event_type": "inbound",
+      "message": "Inbound accepted 5/5",
+      "quantity": 5
+    }
+  ],
+  "pick_lead_times": [
+    0.9674455142301728,
+    1.8706154812458147,
+    0.8318431636206363,
+    1.5071188206510904,
+    0.9915911796522678,
+    1.2559127607648044,
+    1.4434737097456392,
+    1.1518139376885124,
+    1.7276820089464273,
+    1.2561514700470013,
+    1.6421843761502615,
+    1.12393739214113,
+    0.8385202926848478,
+    1.8957633490226513,
+    1.177613456958177,
+    1.501503188268245,
+    1.9967909335869862,
+    0.991978402066934,
+    1.4349372141189605,
+    1.722318479188928,
+    1.3444684475950481,
+    1.1581337497383544,
+    1.9069208967419229,
+    1.089045910936676,
+    0.9027841424814511,
+    1.3703388537184793,
+    1.9146961916026157,
+    1.4210910092427156,
+    0.8768310755916104,
+    0.8706485202515921,
+    1.1341727167574618,
+    1.9226170886967964,
+    0.9163169770745867,
+    1.836604098043523,
+    1.7607110130340402,
+    1.355153682081152,
+    1.5825738727982355,
+    1.9627955087416922,
+    0.9975645456818256,
+    1.6359098043201925,
+    1.3840056939851877,
+    1.1763257717236684,
+    1.9529346839293282,
+    0.8815530360509172,
+    1.5134229842401226,
+    1.478272308612901,
+    0.9570539385529457,
+    1.1794126355262335,
+    0.8879128653195494,
+    1.984679676357814,
+    1.8537523579683182
+  ],
+  "inbound_lead_times": [
+    1.747891074839,
+    3.731137358190516,
+    2.7724507646096654,
+    3.6832562503152175,
+    3.8958430410245306,
+    2.662827228345364,
+    2.5984914145515106,
+    3.569611583632792,
+    3.8420618468097487,
+    3.898018559425438,
+    1.8242235622298466,
+    3.243505163201263,
+    2.1352614116953106,
+    3.5808379052480177,
+    3.9516657451064248,
+    2.1504181411046375,
+    4.0354045399312355,
+    4.024604759142747,
+    3.0025028636693207,
+    2.258425111199557,
+    3.7561438497429265,
+    2.933891950054914,
+    3.656906506768678,
+    2.384170009931438,
+    4.1564284942309655,
+    2.763654820180676,
+    2.836069658098012,
+    4.058680991672958,
+    2.6778010845555684,
+    4.040635613757075,
+    2.653091019557536,
+    3.034157392026543,
+    2.3599298525830648,
+    2.6658641238902874,
+    2.947223894317773
+  ]
+}
